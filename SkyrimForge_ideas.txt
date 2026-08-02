@@ -1,0 +1,35 @@
+Skyrim special edition
+All native maps open (tamriel, solstein, etc.)
+Multiplayer
+Servers hosted by google, various across world for reduced lag/ improved speed for user locations
+Multi-world - player can hop between worlds
+Limited npcs (keep harmless stable humans/humanoids near cities/towns,
+shopkeepers, creatures for leveling)
+Enable npc shopkeeper trading
+Implement controlled economy (shops buy at set rates, shop specializations, general store to sell all at reduced rates)
+Grand exchange/auction house player trading exchange (locations?)
+Exponential leveling system like runescape OSRS
+All skills enabled, native spells/enchantments
+Disallow all player local mods and code customizations
+Created game launcher
+Allow 1500 players per world
+Have to start 20 worlds
+Enable player trading
+Full xbox and ps4 controller support, and mouse and keyboard
+Functionality between controll and mouse/keyboard should be equal (no additonal keyboard function)
+Allow PVP
+Allow PVE but make shopkeepers and most humans/humanoids npcs to get no damage
+Player chat available, boilerplate drop downs available for controller users
+Enable voice chat thru discord
+Location based voice to limit voice carry distance (yell, local, whisper)
+Player trading screens
+Player guild chat
+One character per account
+Setup where users pay $0.10 per hour of play time (in 6 min. increments)
+User will add credits to account to fund game play time
+Charge goes to funding server & development
+Game is one mod, develop downloadable executable to obtain mod
+User can manual install mod or use vortex
+Account creation requires email and password
+Server authority on multiplayer (drops, inventory, location, etc)
+
