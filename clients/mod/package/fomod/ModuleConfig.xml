@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Minimal FOMOD-style descriptor for Vortex / Mod Manager awareness.
+  This does not ship game assets. Installers should copy stub config only.
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <moduleName>Skyrim Forge Client Stubs</moduleName>
+  <installSteps order="Explicit">
+    <installStep name="Core">
+      <optionalFileGroups>
+        <group name="Forge stubs" type="SelectExactlyOne">
+          <plugins>
+            <plugin name="Stub package (recommended)">
+              <description>
+                Copies Forge config stubs and documentation.
+                Does not inject into Skyrim.exe or register a real SKSE DLL.
+              </description>
+              <files>
+                <folder source="Data" destination="Data" priority="0" />
+                <file source="manifest.json" destination="SkyrimForge/manifest.json" />
+              </files>
+              <typeDescriptor>
+                <type name="Recommended" />
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+  </installSteps>
+</config>

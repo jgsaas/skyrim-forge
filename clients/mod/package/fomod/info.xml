@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fomod>
+  <Name>Skyrim Forge Client Stubs</Name>
+  <Author>Skyrim Forge contributors</Author>
+  <Version>0.1.0</Version>
+  <Description>
+    Independent fan project stubs for Skyrim Forge. No Bethesda IP or game assets.
+  </Description>
+  <Website>https://github.com/example/skyrim-forge</Website>
+</fomod>

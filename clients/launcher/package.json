@@ -1,0 +1,26 @@
+{
+  "name": "@skyrim-forge/launcher",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Skyrim Forge custom launcher — account login, mod install, Steam path stubs",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "echo \"no lint configured\""
+  },
+  "dependencies": {
+    "@skyrim-forge/protocol": "workspace:*",
+    "@skyrim-forge/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

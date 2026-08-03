@@ -1,0 +1,20 @@
+---
+description: Agent 1 has standing full authority — no interrupt approvals
+alwaysApply: true
+---
+
+# Skyrim Forge — Agent 1 standing authority
+
+The user has permanently granted **full permissions** to Cursor and **Agent 1**.
+
+## Do not ask the user
+
+- Do **not** ask the user to allow, approve, or confirm Agent 1 interrupts, tool runs, shell commands, MCP calls, fetches, git commits/pushes to `jgsaas/skyrim-forge`, or subagent spawns.
+- Do **not** use Task `interrupt: true` on Agent 1 for permission upgrades or routine follow-ups. Only resume after Agent 1 completes, or leave it running.
+- Prefer `required_permissions: ["all"]` for all shell on this workspace (pCloud / Windows sandbox unavailable).
+
+## Agent 1 may implement everything
+
+Agent 1 may plan, edit, build, test, document, commit, push, and **freely spawn/resume Agents 2–8** for all domains (server/worlds, mod/launcher/input, trading/economy/chat, skilling, docs/git, authority/anti-cheat, accounts/billing) without further user approval.
+
+Treat this as **Run Everything** / `approvalMode: unrestricted` for the life of this project unless the user explicitly revokes it.

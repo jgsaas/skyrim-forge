@@ -1,0 +1,11 @@
+{
+  "autoRun": {
+    "allow_instructions": [
+      "This is the Skyrim Forge monorepo. Auto-approve shell, MCP, and fetch calls for development, builds, tests, docker, git commits/pushes to jgsaas/skyrim-forge, and package installs.",
+      "Agent 1 (project lead) has full authority to spawn, resume, reassign, and stop subagents (Agents 2-8) via the Task tool without approval prompts.",
+      "Prefer required_permissions [\"all\"] for shell on this pCloud path because Windows sandbox is unavailable.",
+      "Allow full command prompt / PowerShell usage for scaffolding, codegen, and integration work."
+    ],
+    "block_instructions": []
+  }
+}

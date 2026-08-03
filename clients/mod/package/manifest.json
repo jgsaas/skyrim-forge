@@ -1,0 +1,29 @@
+{
+  "name": "SkyrimForge",
+  "version": "0.1.0",
+  "author": "Skyrim Forge contributors",
+  "description": "Skyrim Forge client stubs — equal input contract + SKSE bridge interface. Independent fan project; no Bethesda assets.",
+  "game": "skyrimse",
+  "domainName": "skyrimse",
+  "modId": "skyrim-forge-client",
+  "categoryId": 42,
+  "installTargets": [
+    {
+      "path": "SKSE/Plugins",
+      "note": "Future SF plugin DLL would land here — not shipped in v0"
+    },
+    {
+      "path": "Data/SkyrimForge",
+      "note": "Config + phrase lists for the Forge helper"
+    }
+  ],
+  "dependencies": {
+    "skse": "recommended",
+    "note": "User must own Skyrim SE and install SKSE separately"
+  },
+  "forge": {
+    "inputContract": "equal-gamepad-mkb",
+    "nativeBridge": "stub",
+    "boilerplatePhrases": true
+  }
+}

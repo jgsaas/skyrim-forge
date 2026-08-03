@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Skyrim Forge Launcher</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="brand">
+        <h1>Skyrim Forge</h1>
+        <p class="tagline">Independent fan launcher — not affiliated with Bethesda Softworks.</p>
+      </header>
+
+      <section class="panel" aria-labelledby="login-heading">
+        <h2 id="login-heading">Account</h2>
+        <form id="login-form">
+          <label>
+            Email
+            <input type="email" name="email" required autocomplete="username" placeholder="you@example.com" />
+          </label>
+          <label>
+            Password
+            <input type="password" name="password" required autocomplete="current-password" minlength="1" />
+          </label>
+          <button type="submit">Sign in</button>
+        </form>
+        <p id="login-status" class="status" role="status"></p>
+        <div id="playtime" class="playtime" hidden>
+          <h3>Playtime / credits</h3>
+          <p id="playtime-label"></p>
+          <p id="playtime-detail" class="muted"></p>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="steam-heading">
+        <h2 id="steam-heading">Steam path</h2>
+        <button type="button" id="detect-steam">Detect Steam / Skyrim SE</button>
+        <pre id="steam-out" class="out"></pre>
+      </section>
+
+      <section class="panel" aria-labelledby="mod-heading">
+        <h2 id="mod-heading">Mod package</h2>
+        <p class="muted">
+          Copies the stub package from <code>clients/mod/dist-package</code>.
+          Does not inject into Skyrim.exe.
+        </p>
+        <label>
+          Install destination
+          <input type="text" id="install-dir" placeholder=".forge-install" />
+        </label>
+        <button type="button" id="install-mod">Download / install stub package</button>
+        <pre id="install-out" class="out"></pre>
+      </section>
+
+      <footer class="disclaimer">
+        Skyrim® and related trademarks belong to Bethesda Softworks / ZeniMax.
+        This project claims no ownership of Bethesda IP and distributes no copyrighted game assets.
+      </footer>
+    </main>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

@@ -1,4 +1,4 @@
-# OS
+﻿# OS
 Thumbs.db
 Desktop.ini
 .DS_Store
@@ -16,8 +16,21 @@ Desktop.ini
 *.pem
 credentials.json
 
-# Build / deps (when tooling is added)
+# Build / deps
 node_modules/
 dist/
 build/
+coverage/
+*.tsbuildinfo
 *.log
+
+# pnpm
+.pnpm-store/
+
+# Electron
+clients/launcher/out/
+clients/launcher/release/
+
+# Local data
+.tmp/
+data/

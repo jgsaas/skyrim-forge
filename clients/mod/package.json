@@ -1,0 +1,36 @@
+{
+  "name": "@skyrim-forge/mod",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Skyrim Forge mod package stubs — SKSE bridge, Vortex manifest, equal input contract",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./input": {
+      "types": "./dist/input/index.d.ts",
+      "import": "./dist/input/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/sync-dist-package.mjs",
+    "dev": "tsx watch scripts/dev.mjs",
+    "sync-package": "node scripts/sync-dist-package.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "echo \"no lint configured\""
+  },
+  "dependencies": {
+    "@skyrim-forge/protocol": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
